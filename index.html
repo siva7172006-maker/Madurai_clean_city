@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madurai Clean</title>
+    
+    <!-- PWA Settings -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0F4C75">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧹</text></svg>">
+    
+    <!-- Fonts & Styles -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="app-header">
+        <h1>Madurai Clean</h1>
+        <p>நம் ஊர் நம் பொறுப்பு</p>
+        <p style="font-size: 0.85rem; opacity: 0.8; margin-top: 0.25rem;">(Our City, Our Responsibility)</p>
+        
+        <div class="grid-2 mt-4" style="padding: 0 1rem; transform: translateY(3rem);">
+            <div class="stat-box">
+                <div class="count" id="counter-complaints">0</div>
+                <div class="label">Complaints Today</div>
+            </div>
+            <div class="stat-box">
+                <div class="count" id="counter-resolved">0</div>
+                <div class="label">Resolved Today</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 5rem;">
+        
+        <!-- Actions -->
+        <div class="mb-4 animate-slide-up">
+            <a href="report.html" class="btn btn-primary mb-3">
+                <span style="font-size: 1.5rem;">📷</span> Report Garbage
+            </a>
+            
+            <a href="track.html" class="btn btn-secondary">
+                <span style="font-size: 1.5rem;">🔍</span> Track My Complaint
+            </a>
+        </div>
+
+        <!-- Leaderboard -->
+        <div class="card animate-slide-up" style="animation-delay: 0.2s">
+            <h2 class="mb-3" style="color: var(--primary-color);">🏆 Top Heroes of the Month</h2>
+            <div id="heroes-list">
+                <!-- Javascript will inject leaders here -->
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 mb-4">
+            <a href="dashboard.html" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Municipality Admin Login</a>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
